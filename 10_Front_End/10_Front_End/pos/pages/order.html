@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Management</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+</head>
+<body>
+
+<div class="container mt-4">
+  <h2>Place Order</h2>
+
+  <div>
+    <a href="../index.html">Home</a>
+    <a href="item.html">Item</a>
+    <a href="customer.html">Customer</a>
+  </div>
+  <br>
+
+  <input type="hidden" id="orderId" placeholder="Order ID" class="form-control mb-2">
+
+  <input type="date" id="orderDate" class="form-control mb-2">
+
+  <select id="customerSelect" class="form-control mb-2">
+    <option value="">Select Customer</option>
+  </select>
+
+  <select id="itemSelect" class="form-control mb-2">
+    <option value="">Select Item</option>
+  </select>
+
+  <input type="number" id="orderQty" placeholder="Qty" class="form-control mb-2">
+
+  <button class="btn btn-success" onclick="placeOrder()">Place Order</button>
+</div>
+
+<div class="container mt-4">
+  <table class="table table-bordered" id="orderTable">
+    <thead>
+    <tr>
+      <th>Order ID</th>
+      <th>Date</th>
+      <th>Customer</th>
+      <th>Item</th>
+      <th>Qty</th>
+      <th>Total Rs</th>
+      <th>Action</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="../js/order.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Item Management</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <!--  <link rel="stylesheet" href="./style.css">-->
+</head>
+<body>
+<div class="container">
+  <h1>Item Management</h1>
+</div>
+
+<div class="container p-3">
+  <div>
+    <a href="../index.html">Home</a>
+    <a href="customer.html">Customer</a>
+    <a href="order.html">Order</a>
+  </div>
+  <br>
+  <input type="hidden" id="itemId" placeholder="Item Id">
+  <input type="text" id="itemName" placeholder="Item Name">
+  <input type="number" id="itemQty" placeholder="Item Qty">
+  <input type="number" id="unitPrice" placeholder="Unit Price" step="0.00">
+</div>
+
+<div class="container p-3">
+  <button id="addItem" class="btn btn-primary" onclick="saveItem()">Add Item</button>
+  <button id="updateItem" class="btn btn-secondary" onclick="updateItem()">Update Item</button>
+  <button id="deleteItem" class="btn btn-danger" onclick="deleteItem()">Delete Item</button>
+  <button id="clearItem" class="btn btn-secondary" onclick="clearItemFields()">Reset</button>
+
+</div>
+
+<div class="container p-3">
+  <table id="itemTable" class="table table-bordered">
+    <thead>
+    <tr>
+      <th>Id</th>
+      <th>Name</th>
+      <th>Qty</th>
+      <th>Unit Price</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+
+  </table>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="../js/item.js"></script>
+
+
+</body>
+</html>
